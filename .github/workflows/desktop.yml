@@ -1,9 +1,7 @@
 name: Build desktop app
 
+# Run by hand from the Actions tab (Build desktop app, then Run workflow).
 on:
-  push:
-    branches: [main]
-    paths: ['desktop/**', '.github/workflows/desktop.yml']
   workflow_dispatch:
 
 permissions:
