@@ -8,3 +8,7 @@ To ship an update:
 3. Commit and push to `main`. Pages redeploys in a minute or two, and the app updates the next time it opens online.
 
 Saves live in the phone's browser storage (IndexedDB), never in this repository. Icons are rendered from `build/icon.svg` to `icon-180.png`, `icon-192.png` and `icon-512.png`.
+
+## Desktop edition (`desktop/`)
+
+A Windows Electron app with its own copy of the game (`desktop/app/index.html`), deliberately separate from the web/iPhone game: changes to one are not copied to the other unless asked. Saves go to `Documents\League Office\saves`; logos are downloaded from ESPN's public team list on first launch. Pushing to `desktop/**` runs `.github/workflows/desktop.yml`, which builds the installer on Windows and attaches it to the `desktop-v<version>` release. Bump the version in `desktop/package.json` for a new release.
